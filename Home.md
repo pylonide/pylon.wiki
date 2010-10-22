@@ -8,4 +8,4 @@ Official Cloud9IDE Wiki
 **Questions**
 
 * [Google Group](http://groups.google.com/group/cloud9-ide)
-* IRC: channel: #cloud9ide on freenode. 
+* IRC: #cloud9ide on freenode. 
