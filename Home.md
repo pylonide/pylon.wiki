@@ -1,4 +1,4 @@
-=Official Cloud9IDE Wiki
+Official Cloud9IDE Wiki
 
 * [[How to use Cloud9]]
 * [[How to write an extension]]
