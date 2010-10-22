@@ -1,1 +1,3 @@
-Welcome to the cloud9 wiki!
+Index
+
+[How to use Cloud9]
