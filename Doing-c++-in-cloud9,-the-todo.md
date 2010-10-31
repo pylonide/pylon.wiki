@@ -14,6 +14,9 @@ Step 1
 
 
 Step 2
+
 * We need a C++ type/declaration parser for 'jump to definition' functionality
+
 * support for GDB to launch a process and step/trace/view
+
 * Autocomplete via type info
