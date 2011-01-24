@@ -4,6 +4,7 @@ Official Cloud9IDE Wiki
 * [[How to write an extension]]
 * [[Doing C++ in cloud9, the todo]]
 * [[Cloud9 Roadmap]]
+* [[FAQ]]
 
 **Questions**
 
