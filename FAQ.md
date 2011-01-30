@@ -4,7 +4,7 @@ The Cloud9 project comes in two flavors: locally-hosted and in the cloud. The Gi
 
 <br />
 **How do I enable keyboard bindings ?**<br />
-env.editor.setKeyboardHandler(require("ace/keyboard/keybinding/vim").Vim)
+`env.editor.setKeyboardHandler(require("ace/keyboard/keybinding/vim").Vim)`
 
 <br />
 **Where can I find the default keybindings and hot keys?**<br />
