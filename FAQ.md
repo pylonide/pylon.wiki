@@ -8,5 +8,5 @@ env.editor.setKeyboardHandler(require("ace/keyboard/keybinding/vim").Vim)
 
 <br />
 **Where can I find the default keybindings and hot keys?**<br />
-You can find them in client/ext/keybindings_default/default_*.js
+You can find them in [https://github.com/ajaxorg/cloud9/tree/master/client/ext/keybindings_default](client/ext/keybindings_default)
 
