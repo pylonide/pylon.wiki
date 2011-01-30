@@ -1,12 +1,12 @@
 # FAQ
-**Why we have two issue trackers for Cloud9 ?**<br />
-Cloud9 project is divided to two versions: localhost and hosted. Github issue tracker is used for the localhost version and the Lighthouse is for the hosted one.
+**Why do we have two issue trackers for Cloud9 ?**<br />
+The Cloud9 project comes in two flavors: locally-hosted and in the cloud. The Github issue tracker is used for the locally-hosted version and [Lighthouse](http://cloud9ide.lighthouseapp.com) is used for the cloud version.
 
 <br />
-**How to enable keyboard bindings ?**<br />
+**How do I enable keyboard bindings ?**<br />
 env.editor.setKeyboardHandler(require("ace/keyboard/keybinding/vim").Vim)
 
 <br />
-**Where can I find keybindings & hot keys that are bundled with the github code?**<br />
+**Where can I find the default keybindings and hot keys?**<br />
 You can find them in client/ext/keybindings_default/default_*.js
 
