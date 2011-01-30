@@ -7,6 +7,6 @@ Cloud9 project is divided to two versions: localhost and hosted. Github issue tr
 env.editor.setKeyboardHandler(require("ace/keyboard/keybinding/vim").Vim)
 
 <br />
-**where can I find keybindings & hot keys that are bundled with the github code?**<br />
+**Where can I find keybindings & hot keys that are bundled with the github code?**<br />
 You can find them in client/ext/keybindings_default/default_*.js
 
