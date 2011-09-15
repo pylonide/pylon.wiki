@@ -2,7 +2,7 @@
 
 This list is maintained and reviewed sporadically by the [Cloud9 IDE](http://c9.io) team. The contents, versions and links to the code are usually up to date.
 
-If you have created an extension and you wish you share it here, please send an email to luis AT ajax DOT org or info AT ajax DOT org with all the details including:
+If you have created an extension and you wish you share it here, please send an email to (luis AT ajax DOT org) or (info AT ajax DOT org) with all the details including:
 
 - Title & description
 - Git url / Web url
