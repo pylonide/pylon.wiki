@@ -12,6 +12,7 @@ If you have created an extension and you wish you share it here, please send an 
 
 If you want to contribute with a syntax highlighter for a new programming language, please create a pull request or Github issue for the ACE project [[https://github.com/ajaxorg/ace]]
 
+---
 ###LiveCoffee###
 __Github__: [[https://github.com/tanepiper/cloud9-livecoffee-ext ]]
 
