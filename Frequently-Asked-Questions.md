@@ -33,7 +33,7 @@ Due to the nature of our releases, we are currently very focused on developing t
 - Use the console to install a NPM package that suits your needs
 - Build a simple runner file to compile or execute or debug your code
 
-Here's an example of (http://screencast.com/t/ovz6wyHDb4XV)[installing uglify-js to obfuscate JavaScript code].
+Here's an example of [installing uglify-js to obfuscate JavaScript code](http://screencast.com/t/ovz6wyHDb4XV).
 
 
 **Cloud9 does not support MySQL or any other type of Database system, what do I do?**<br />
