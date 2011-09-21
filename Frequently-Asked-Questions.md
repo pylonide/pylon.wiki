@@ -11,7 +11,7 @@
 The Cloud9 project comes in two flavors: locally-hosted and in the cloud. The Github issue tracker is used for the locally-hosted version and [Lighthouse](http://cloud9ide.lighthouseapp.com) is used for the cloud version.
 
 <h3 id="faq-ide">IDE questions</h3>
-**How do I enable keyboard bindings?**<br />
+**How do I enable VIM keyboard bindings?**<br />
 `env.editor.setKeyboardHandler(require("ace/keyboard/keybinding/vim").Vim)`
 
 <br />
