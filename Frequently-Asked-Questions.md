@@ -35,7 +35,7 @@ Due to the nature of our releases, we are currently very focused on developing t
 
 Here's an example of [installing uglify-js to obfuscate JavaScript code](http://screencast.com/t/ovz6wyHDb4XV).
 
-
+<br />
 **Cloud9 does not support MySQL or any other type of Database system, what do I do?**<br />
 
 
