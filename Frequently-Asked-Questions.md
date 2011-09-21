@@ -30,10 +30,11 @@ The first and most common way is to develop your project is using an FTP(S) conn
 **I can't find any extension to do X or Y, can you implement it on the IDE?**<br />
 Due to the nature of our releases, we are currently very focused on developing the most important features for the editor, in order give every user the best experience that an online IDE can offer. However, Cloud9 IDE is very flexible and provides an array of tools such as NPM; the Node Package Manager. Often finding or writing scripts to perform specific tasks is a very simple process:
 
-- Use the console to install the npm package to suit your task
+- Use the console to install a NPM package that suits your needs
 - Build a simple runner file to compile or execute or debug your code
 
-´sample´
+Here's an example of (http://screencast.com/t/ovz6wyHDb4XV)[installing uglify-js to obfuscate JavaScript code].
+
 
 **Cloud9 does not support MySQL or any other type of Database system, what do I do?**<br />
 
