@@ -25,7 +25,7 @@ You can find them in [client/ext/keybindings_default](https://github.com/ajaxorg
 **Can I upload non-ascii files to my projects, such as images and other binary files?**<br />
 For now, HTML5 drag and drop API doesn't fully work with Cloud9, but you can upload images in some other ways.
 
-The first and most common way is to develop your project is using an FTP(S) connection. However, since this is not always the case you can also send a request to the running jsDav server under your project's workspace URL. An example of sending a PUT request to the jsDav server would be:
+The first and most common way is to develop your project using an FTP(S) connection. However, since this is not always the case you can also send a request to the running jsDav server under your project's workspace URL. An example of sending a PUT request to the jsDav server would be:
 
 `curl -X PUT http://c9.io/your_user/your_project/workspace/image.png --header "Content-type: image/png" --header "Cookie: c9.devel.sid=YOUR_SID_HASH" --data-binary @image.png`
 
