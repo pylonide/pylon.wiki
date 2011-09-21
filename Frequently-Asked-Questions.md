@@ -19,7 +19,7 @@ The Cloud9 project comes in two flavors: locally-hosted and in the cloud. The Gi
 You can find them in [client/ext/keybindings_default](https://github.com/ajaxorg/cloud9/tree/master/client/ext/keybindings_default)
 
 <br />
-**Can I upload non-ascii files to my projects, such as images and binary files?**<br />
+**Can I upload non-ascii files to my projects, such as images and other binary files?**<br />
 For now, HTML5 drag and drop API doesn't fully work with Cloud9, but you can upload images in some other ways.
 
 The first and most common way is to develop your project is using an FTP(S) connection. However, since this is not always the case you can also send a request to the running jsDav server under your project's workspace URL. An example of sending a PUT request to the jsDav server would be:
