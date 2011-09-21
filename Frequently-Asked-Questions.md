@@ -41,4 +41,4 @@ Here's an example of [installing uglify-js to obfuscate JavaScript code](http://
 <br />
 **Cloud9 does not support MySQL or any other type of Database system, what should I do?**<br />
 
-Database support in our Run VMs is not implemented yet. We strongly advise you to host your databases in a either your own local machine, or a remote server.
+Database support in our Run VMs is not implemented yet. We strongly advise you to host your databases in either your own local machine, or a remote server.
