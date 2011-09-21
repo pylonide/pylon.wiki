@@ -1,0 +1,26 @@
+# Frequently Asked Questions (FAQ)
+
+
+- [General questions](#faq-general)
+- [IDE questions](#faq-ide)
+- [Technical questions](#faq-technical)
+
+<h3 id="faq-general">General questions</h3>
+
+**Why do you have two issue trackers for Cloud9?**<br />
+The Cloud9 project comes in two flavors: locally-hosted and in the cloud. The Github issue tracker is used for the locally-hosted version and [Lighthouse](http://cloud9ide.lighthouseapp.com) is used for the cloud version.
+
+<h3 id="faq-ide">IDE questions</h3>
+**How do I enable keyboard bindings?**<br />
+`env.editor.setKeyboardHandler(require("ace/keyboard/keybinding/vim").Vim)`
+
+<br />
+**Where can I find the default keybindings and hot keys?**<br />
+You can find them in [client/ext/keybindings_default](https://github.com/ajaxorg/cloud9/tree/master/client/ext/keybindings_default)
+
+<br />
+**Can I upload non-ascii files to my projects, such as images and binary files?**<br />
+For now, HTML5 image uploading by dragging api doesn't fully work, but you can upload images in other ways.
+The first and most common way is to develop your project using an FTP(S) connection. However, since this is not always the case you can always do it with a non-FTP project by sending a PUT request to the jsDav server:
+
+`curl -X PUT http://c9.io/your_user/your_project/workspace/image.png --header "Content-type: image/png" --header "Cookie: c9.devel.sid=YOUR_SID_HASH" --data-binary @image.png`
