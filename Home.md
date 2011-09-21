@@ -5,7 +5,7 @@ Official Cloud9IDE Wiki
 * [[List of 3rd party extensions]]
 * [[Doing C++ in cloud9, the todo]]
 * [[Cloud9 Roadmap]]
-* [[Frequenly Asked Questions]]
+* [[Frequenly Asked Questions (FAQ)]]
 
 **Questions**
 
