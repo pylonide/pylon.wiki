@@ -7,6 +7,9 @@
 
 <h3 id="faq-general">General questions</h3>
 
+**I'm on a free account. Are my FTP projects accessible to the public or other Cloud9 IDE users?**<br />
+No. For both Free and Premium accounts FTP projects are always private. You are the only one that has access to them.
+
 **Why do you have two issue trackers for Cloud9?**<br />
 The Cloud9 project comes in two flavors: locally-hosted and in the cloud. The Github issue tracker is used for the locally-hosted version and [Lighthouse](http://cloud9ide.lighthouseapp.com) is used for the cloud version.
 
