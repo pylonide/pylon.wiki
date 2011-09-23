@@ -17,6 +17,10 @@ The Cloud9 project comes in two flavors: locally-hosted and in the cloud. The Gi
 Yes, there are plans of short/medium-term integration of PHP (with debugger), specially targeting one or several of the most popular PHP cloud-based platforms.
 
 <h3 id="faq-ide">IDE questions</h3>
+**I want to build an extension myself, where do I start?**<br />
+There's a template on the Cloud9 IDE repository if you wish to start developing a new extension. See the Wiki page about [3rd party extensions](https://github.com/ajaxorg/cloud9/wiki/List-of-3rd-party-extensions).
+
+
 **How do I enable VIM keyboard bindings?**<br />
 We haven't yet ported these, but when we do we'll also build keybinding for other known projects.
 `env.editor.setKeyboardHandler(require("ace/keyboard/keybinding/vim").Vim)`
