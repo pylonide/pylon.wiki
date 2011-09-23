@@ -20,16 +20,13 @@ Yes, there are plans of short/medium-term integration of PHP (with debugger), sp
 **I want to build an extension myself, where do I start?**<br />
 There's a template on the Cloud9 IDE repository if you wish to start developing a new extension. See the Wiki page about [3rd party extensions](https://github.com/ajaxorg/cloud9/wiki/List-of-3rd-party-extensions).
 
-
 **How do I enable VIM keyboard bindings?**<br />
 We haven't yet ported these, but when we do we'll also build keybinding for other known projects.
 `env.editor.setKeyboardHandler(require("ace/keyboard/keybinding/vim").Vim)`
 
-<br />
 **Where can I find the default keybindings and hot keys?**<br />
 You can find them in [client/ext/keybindings_default](https://github.com/ajaxorg/cloud9/tree/master/client/ext/keybindings_default)
 
-<br />
 **Can I upload non-ascii files to my projects, such as images and other binary files?**<br />
 For now, HTML5 drag and drop API doesn't fully work with Cloud9, but you can upload images in some other ways.
 
@@ -46,7 +43,6 @@ Due to the nature of our releases, we are currently very focused on developing t
 
 Here's an example of [installing uglify-js to obfuscate JavaScript code](http://screencast.com/t/ovz6wyHDb4XV).
 
-<br />
 **Cloud9 does not support MySQL or any other type of Database system, what should I do?**<br />
 
 Database support in our Run VMs is not implemented yet. We strongly advise you to host your databases in either your own local machine, or a remote server.
