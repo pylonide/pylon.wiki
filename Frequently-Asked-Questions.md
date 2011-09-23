@@ -18,6 +18,7 @@ Yes, there are plans of short/medium-term integration of PHP (with debugger), sp
 
 <h3 id="faq-ide">IDE questions</h3>
 **How do I enable VIM keyboard bindings?**<br />
+We haven't yet ported these, but when we do we'll also build keybinding for other known projects.
 `env.editor.setKeyboardHandler(require("ace/keyboard/keybinding/vim").Vim)`
 
 <br />
