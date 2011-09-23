@@ -1,4 +1,4 @@
-# Frequently Answered Questions (FAQ)
+# Frequently Asked Questions (FAQ)
 
 
 - [General questions](#faq-general)
