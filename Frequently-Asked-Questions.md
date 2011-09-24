@@ -46,3 +46,16 @@ Here's an example of [installing uglify-js to obfuscate JavaScript code](http://
 **Cloud9 does not support MySQL or any other type of Database system, what should I do?**<br />
 
 Database support in our Run VMs is not implemented yet. We strongly advise you to host your databases in either your own local machine, or a remote server.
+
+**How can I push changes directly from Cloud9 IDE to Heroku?**<br />
+
+Heroku deployments are as natural as "git push". However, there are a couple of things to bare in mind when uploading changes to your Heroku apps:
+
+- First, a bare _git push_ won't do it. Heroku revokes tree changes which aren't updated to the latest commit. For this reason Heroku imposes the use of 'master' branch for deployments.
+- Secondly, Heroku git **remotes** are a must when performing a _git push_ command; to create a new deployment (hence adding a remote), click on the panel "Deploy" on the left sidebar of the IDE. This is the easiest way to deploy to Heroku. Also, typing _git remote show_ in the **console**, will display your *heroku\_\** git remotes after having created a new deploy target through the UI. If you decide to manually set this up, you might want to run a command such as _git remote add **my\_heroku\_remote** **git\_url**_
+
+Finally, if you aren't using the UI to deploy, you may run this command to upload the latest version of your app:
+
+_git push **my\_heroku\_remote** master_
+
+If you are working on a branch different from 'master', do not forget to merge your changes into it before pushing!
