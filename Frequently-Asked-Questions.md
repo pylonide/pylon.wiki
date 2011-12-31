@@ -11,7 +11,7 @@
 No. For both Free and Premium accounts FTP projects are always private. You are the only one that has access to them.
 
 **Why do you have two issue trackers for Cloud9?**<br />
-The Cloud9 project comes in two flavors: locally-hosted and in the cloud. The Github issue tracker is used for the locally-hosted version and [Lighthouse](http://cloud9ide.lighthouseapp.com) is used for the cloud version.
+The Cloud9 project comes in two flavors: locally-hosted and in the cloud. The Github issue tracker is used for the locally-hosted version and [Zendesk](http://support.cloud9ide.com/) is used for the cloud version.
 
 **Do you have plans for support of a PHP PaaS, such as Orchestra IO or PHPFog**<br />
 Yes, there are plans of short/medium-term integration of PHP (with debugger), specially targeting one or several of the most popular PHP cloud-based platforms.
