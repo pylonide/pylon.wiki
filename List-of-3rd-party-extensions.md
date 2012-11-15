@@ -1,8 +1,6 @@
-##This page contains all the user-contributed extensions for Cloud9 IDE##
+This is a list of external and third-party extensions to Cloud9. The list is maintained and reviewed sporadically by the [Cloud9 IDE](http://c9.io) team. The contents, versions and links to the code are usually up to date.
 
-This list is maintained and reviewed sporadically by the [Cloud9 IDE](http://c9.io) team. The contents, versions and links to the code are usually up to date.
-
-If you have created an extension and you wish you share it here, please send an email to (luis AT ajax DOT org) or (info AT ajax DOT org) with all the details including:
+If you have created an extension and you wish you share it here, please send an email to (info AT ajax DOT org) with all the details including:
 
 - Title & description
 - Git url / Web url
@@ -10,13 +8,15 @@ If you have created an extension and you wish you share it here, please send an 
 - Author
 - Example or demo (if available)
 
-**About the tutorial**: To learn how to create an extension, refer to the commented source of the extension template file [[ https://github.com/ajaxorg/cloud9/blob/master/doc/ext.extension_template/extension_template.js ]]
+### Creating your own ###
+
+To learn how to create an extension, refer to the commented source of the extension template file [[ https://github.com/ajaxorg/cloud9/blob/master/doc/ext.extension_template/extension_template.js ]]
 
 If you want to contribute with a syntax highlighter for a new programming language, please create a pull request or Github issue for the ACE project [[https://github.com/ajaxorg/ace]]
 
 ---
 ###LiveCoffee###
-__Github__: [[https://github.com/tanepiper/cloud9-livecoffee-ext ]]
+__GitHub__: [[https://github.com/tanepiper/cloud9-livecoffee-ext ]]
 
 __Author__: Tane Piper
 
@@ -30,10 +30,54 @@ editor in the tabs)_
 
 ---
 ###Scratchpad###
-__Github__: [[https://github.com/tanepiper/cloud9-scratchpad]]
+__GitHub__: [[https://github.com/tanepiper/cloud9-scratchpad]]
 
 __Author__: Tane Piper
 
 __Comments__: _Version 1.0, simple scratchpad for copying and pasting code to and from._
 
 ---
+
+### Cloud9's hitlist ###
+
+__GitHub__: https://github.com/c9/hitlist
+
+__Author__: Sergi Mansilla
+
+---
+
+### Hello world ###
+
+__GitHub__: https://github.com/lennartcl/cloud9-hello-plugin
+
+__Author__: Lennart Kats
+
+---
+
+### PHP Linter ####
+
+__GitHub__: https://github.com/lennartcl/cloud9-php
+
+__Author__: Lennart Kats
+
+__Comments__: proof of concept, now integrated in Cloud9
+
+---
+
+### TypeScript linter
+
+__GitHub__: https://github.com/lennartcl/cloud9-typescript
+
+__Author__: Lennart Kats
+
+__Comments__: proof of concept
+
+---
+
+### CoffeeScript linter
+
+__GitHub__: https://github.com/lennartcl/cloud9-coffeelint
+
+__Author__: Lennart Kats
+
+__Comments__: proof of concept
