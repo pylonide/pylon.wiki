@@ -81,3 +81,9 @@ __GitHub__: https://github.com/lennartcl/cloud9-coffeelint
 __Author__: Lennart Kats
 
 __Comments__: proof of concept
+
+### Markdown Preview
+
+__GitHub__: https://github.com/brads-tools/c9ext-mdpreview
+
+__Author__: Bradley Matusiak
