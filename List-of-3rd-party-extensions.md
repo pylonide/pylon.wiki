@@ -70,7 +70,7 @@ __GitHub__: https://github.com/lennartcl/cloud9-typescript
 
 __Author__: Lennart Kats
 
-__Comments__: proof of concept
+__Comments__: proof of concept: installs a server-side TypeScript linter and integrates it into the editor
 
 ---
 
@@ -80,7 +80,7 @@ __GitHub__: https://github.com/lennartcl/cloud9-coffeelint
 
 __Author__: Lennart Kats
 
-__Comments__: proof of concept
+__Comments__: proof of concept: installs a server-side CoffeeScript linter and integrates it into the editor
 
 ---
 
