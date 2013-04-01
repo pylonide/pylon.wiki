@@ -4,12 +4,11 @@ Official Cloud9IDE Wiki
 * [[Installation and Usage]]
 * [[Updating]]
 
-**Extension**
-* [[How to write an extension]]
-* [[List of 3rd party extensions]]
-
 **Development** 
 * [[Development]]
+* **Extensions**
+  * [[How to write an extension]]
+  * [[List of 3rd party extensions]]
 
 **Questions**
 * [[Frequently Asked Questions]]
