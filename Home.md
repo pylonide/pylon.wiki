@@ -3,6 +3,7 @@ Official Cloud9IDE Wiki
 * [[How to write an extension]]
 * [[List of 3rd party extensions]]
 * [[Frequently Asked Questions]]
+* [[Installation and Usage]]
 
 **Questions**
 
