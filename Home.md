@@ -13,4 +13,7 @@ Official Cloud9IDE Wiki
 **Questions**
 * [[Frequently Asked Questions]]
 * [Google Group](http://groups.google.com/group/cloud9-ide)
-* IRC: #cloud9ide on freenode. 
+* [IRC: #cloud9ide on freenode] (irc://chat.freenode.net/#cloud9ide)
+
+**External Links**
+* [Ubuntu Install] (http://ubuntuforums.org/showthread.php?t=1813076)
