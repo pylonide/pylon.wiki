@@ -16,4 +16,4 @@ Official Cloud9IDE Wiki
 * [IRC: #cloud9ide on freenode] (irc://chat.freenode.net/#cloud9ide)
 
 **External Links**
-* [Ubuntu Install] (http://ubuntuforums.org/showthread.php?t=1813076)
+* [Ubuntu Install] (http://ubuntuforums.org/showthread.php?t=1813076) "Outdated"
