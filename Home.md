@@ -8,6 +8,9 @@ Official Cloud9IDE Wiki
 * [[How to write an extension]]
 * [[List of 3rd party extensions]]
 
+**Development** 
+* [[Development]]
+
 **Questions**
 * [[Frequently Asked Questions]]
 * [Google Group](http://groups.google.com/group/cloud9-ide)
