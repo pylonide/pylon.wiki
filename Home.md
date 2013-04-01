@@ -4,6 +4,7 @@ Official Cloud9IDE Wiki
 * [[List of 3rd party extensions]]
 * [[Frequently Asked Questions]]
 * [[Installation and Usage]]
+* [[Updating]]
 
 **Questions**
 
