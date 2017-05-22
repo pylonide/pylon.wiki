@@ -1,23 +1,24 @@
-Requirements:
+Cloud9 is based on a popular, open-source, cross-platform JavaScript run-time environment called [Node.js](https://nodejs.org/). Additionally, functionality of this app relies of dependency modules written in Node.js ecosystem some of which is still rapidly evolving. Going forward the goal of this maintenance fork is to support the official Node.js versions based on the [LTS calendar](https://github.com/nodejs/LTS).
 
-  * NodeJS `>= 0.6.16`
-  * NPM `>= 1.1.16`
-  * libxml2-dev
+Cloud9 requirements for v2.2.0+
+
+  * NodeJS `>= 4.0.0`
+
+
+Cloud9 requirements for v2.1.x
+
+  * NodeJS `>= 0.10.0`
 
 Install:
+
+This project is node currently via package repositories. To install:
+
 ```sh
-# Be sure you have sourcemint installed:
-npm install -g sm
-
-# Then:
-sm clone --dev https://github.com/ajaxorg/cloud9/tree/master cloud9
-
-# or
-git clone https://github.com/ajaxorg/cloud9.git cloud9
+# Grab the source:
+git clone https://github.com/exsilium/cloud9.git cloud9
 cd cloud9
-sm install
+npm install
 ```
-
 
 The above install steps create a `cloud9` directory in your current directory. Just `cd` into it
 and run `bin/cloud9.sh` to start:
@@ -45,5 +46,4 @@ or use the built in basic authentication through the `--username` and `--passwor
     bin/cloud9.sh --username leuser --password c9isawesome
 
 Cloud9 is compatible with all connect authentication layers,
-to implement your own, please see the `plugins-server/cloud9.connect.basic-auth` plugin
-on how we added basic authentication.
+to implement your own, please see the `plugins-server/cloud9.connect.basic-auth` plugin for how basic authentication was added.
