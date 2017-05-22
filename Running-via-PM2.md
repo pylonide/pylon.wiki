@@ -15,3 +15,15 @@ You can add environment variables for example in your `~/.profile` file as: `exp
 While in the Cloud9 directory, start the app process by:
 
 `pm2 cloud9 start`
+
+Stop the instance by:
+
+`pm2 cloud9 stop`
+
+Restart the instance by:
+
+`pm2 cloud9 restart`
+
+List resource usage:
+
+`pm2 list`
