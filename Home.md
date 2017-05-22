@@ -5,7 +5,7 @@ Cloud9 Wiki
 **Installation, Usage, Updating**
 * [[Installation and Usage]]
     * [[Running via PM2]]
-    * [[Cloud9 behind nginx and https]]
+    * [[Behind nginx and https]]
 * [[Updating]]
 
 **Development** 
