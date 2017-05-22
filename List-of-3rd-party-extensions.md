@@ -10,7 +10,7 @@ If you have created an extension and you wish you share it here, please send an 
 
 ### Creating your own ###
 
-To learn how to create an extension, refer to the commented source of the extension template file [[ https://github.com/ajaxorg/cloud9/blob/master/doc/ext.extension_template/extension_template.js ]]
+To learn how to create an extension, refer to the commented source of the extension template file [[ https://github.com/exsilium/cloud9/blob/master/doc/ext.extension_template/extension_template.js ]]
 
 If you want to contribute with a syntax highlighter for a new programming language, please create a pull request or Github issue for the ACE project [[https://github.com/ajaxorg/ace]]
 
