@@ -1,3 +1,4 @@
+# Getting started
 Cloud9 is based on a popular, open-source, cross-platform JavaScript run-time environment called [Node.js](https://nodejs.org/). Additionally, functionality of this app relies of dependency modules written in Node.js ecosystem some of which is still rapidly evolving. Going forward the goal of this maintenance fork is to support the official Node.js versions based on the [LTS calendar](https://github.com/nodejs/LTS).
 
 Cloud9 requirements for v2.2.0+
