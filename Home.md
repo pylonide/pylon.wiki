@@ -1,6 +1,6 @@
 Cloud9 Wiki
 
-> **Please note!** A lot of information in this Wiki is already more than 5 years old. Update in progress..
+> **Please note!** Some of the information in this Wiki is already more than 5 years old. Update is in progress..
 
 **Installation, Usage, Updating**
 * [[Installation and Usage]]
