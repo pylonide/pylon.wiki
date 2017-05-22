@@ -1,4 +1,6 @@
-Official Cloud9IDE Wiki
+Cloud9 Wiki
+
+> **Please note!** A lot of information in this Wiki is already more than 5 years old. Update in progress..
 
 **Installation, Usage, Updating**
 * [[Installation and Usage]]
@@ -9,11 +11,3 @@ Official Cloud9IDE Wiki
 * **Extensions**
   * [[How to write an extension]]
   * [[List of 3rd party extensions]]
-
-**Questions**
-* [[Frequently Asked Questions]]
-* [Google Group](http://groups.google.com/group/cloud9-ide)
-* [IRC: #cloud9ide on freenode] (irc://chat.freenode.net/#cloud9ide)
-
-**External Links**
-* [Ubuntu Install] (http://ubuntuforums.org/showthread.php?t=1813076) "Outdated"
