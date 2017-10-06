@@ -3,16 +3,24 @@ Cloud9 is based on a popular, open-source, cross-platform JavaScript run-time en
 
 Cloud9 requirements for v2.2.0+
 
-  * NodeJS `>= 4.0.0`
+  * NodeJS `>= 4.8.4`
+  * g++-4.8
+  * make
+  * python
 
 
 Cloud9 requirements for v2.1.x
 
   * NodeJS `>= 0.10.0`
+  * g++-4.8
+  * make
+  * python
+
+(The g++, make and python are required for the PTY component that Cloud9 uses to provide a working terminal)
 
 Install:
 
-This project is node currently via package repositories. To install:
+This project is not available currently via package repositories. To install:
 
 ```sh
 # Grab the source:
