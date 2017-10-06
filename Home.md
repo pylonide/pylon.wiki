@@ -1,15 +1,7 @@
 Cloud9 Wiki
 
-> **Please note!** Some of the information in this Wiki is already more than 5 years old. Update is in progress..
+> **Please help and contribute!**
 
-**Installation, Usage, Updating**
-* [[Installation and Usage]]
-    * [[Running via PM2]]
-    * [[Behind nginx and https]]
-* [[Updating]]
+Before the current c9.io offering, there was an open sourced (GPL) version of Cloud9 with a commercial hosting offering. The whole thing was ahead of it's time. Unfortunately, after numerous investment rounds and before Amazon AWS decided to acquire Cloud9, Inc. the development of Cloud9 was shifted from and open-source license to a custom one that prohibits commercial use.
 
-**Development** 
-* [[Development]]
-* **Extensions**
-  * [[How to write an extension]]
-  * [[List of 3rd party extensions]]
+This project tries to keep alive and build upon the version that came before that shift. **Welcome to the Wiki of Cloud9 - the open sourced version.**
