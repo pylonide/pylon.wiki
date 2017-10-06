@@ -1,0 +1,3 @@
+[Docker](https://www.docker.com) is a software technology providing containerization that helps to abstract Application layer into a service. Docker provides automation to pre-build an image that contains all the defined software components that are required to run an application.
+
+If you are looking to experiment with Cloud9 v2.x, please see the following [Docker image](https://hub.docker.com/r/exsilium/c9v2/) or the Dockerfile repo: [exsilium/docker-c9v2](https://github.com/exsilium/docker-c9v2)
