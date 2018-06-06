@@ -27,3 +27,7 @@ Restart the instance by:
 List resource usage:
 
 `pm2 list`
+
+Check the logs:
+
+`pm2 log`
