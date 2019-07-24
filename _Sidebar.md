@@ -7,4 +7,3 @@
     - [[How to write an extension]]
     - [[List of 3rd party extensions]]
 - [[Keyboard Shortcuts]]
-- [[Frequently Asked Questions]]
