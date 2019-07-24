@@ -2,7 +2,6 @@
 - [[Installation and Usage]]
     - [[Running via PM2]]
     - [[Behind nginx and https]]
-    - [[Running on Docker]]
     - [[Updating]]
 - [[Development]]
     - [[How to write an extension]]
