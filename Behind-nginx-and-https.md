@@ -1,4 +1,4 @@
-Cloud9 only supports basic web authentication and as such, if you plan to use this app over the internet, it is recommended that you install a forwarding proxy like [nginx](http://nginx.org) and use encrypted traffic only via https. The below configuration will help you in setting up the forwarding:
+Pylon supports basic web authentication and as such, if you plan to use this app over the internet, it is recommended that you install a forwarding proxy like [nginx](http://nginx.org) and use encrypted traffic only via https. The below configuration will help you in setting up the forwarding:
 
 * Use https://letsencrypt.org to setup your [nginx](https://nginx.org)
 
@@ -64,8 +64,8 @@ server {
     client_max_body_size 10M;
   }
 
-  # This is not required for Cloud9, however, it shows how to map additional tools do sub-paths
-  location /ungit {
+  # This is not required for Pylon, however, it shows how to map additional tools do sub-paths
+  location /mungit {
     proxy_pass http://localhost:8080;
     proxy_http_version 1.1;
     proxy_set_header Upgrade $http_upgrade;
