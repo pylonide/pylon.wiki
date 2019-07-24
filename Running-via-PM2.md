@@ -6,23 +6,23 @@ PM2 itself is not included with Cloud9. Install it globally by:
 
 Define the following variables:
 
-* `C9_USERNAME` - Username to authenticate as
-* `C9_PASSWORD` - Password for authenticating the user
-* `C9_WORKSPACE` - Path to mount as the workspace
+* `PLN_USERNAME` - Username to authenticate as
+* `PLN_PASSWORD` - Password for authenticating the user
+* `PLN_WORKSPACE` - Path to mount as the workspace
 
-You can add environment variables for example in your `~/.profile` file as: `export C9_USERNAME="test"`
+You can add environment variables for example in your `~/.profile` file as: `export PLN_USERNAME="test"`
 
-While in the Cloud9 directory, start the app process by:
+While in the Pylon directory, start the app process by:
 
-`pm2 cloud9 start`
+`pm2 pylon start`
 
 Stop the instance by:
 
-`pm2 cloud9 stop`
+`pm2 pylon stop`
 
 Restart the instance by:
 
-`pm2 cloud9 restart`
+`pm2 pylon restart`
 
 List resource usage:
 
